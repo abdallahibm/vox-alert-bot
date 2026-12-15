@@ -2624,12 +2624,10 @@
         "0028-568328"
     ],
     "coming": [
-        "https://egy.voxcinemas.com/movies/avengers-doomsday",
-        "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
         "https://egy.voxcinemas.com/movies/dune-part-three",
         "https://egy.voxcinemas.com/movies/bts-world-tour-arirang-in-jakarta-live-viewing"
     ],
     "coming_initialized": true,
-    "coming_digest": "63d524e54def0443f0c166b960075a988b9ef761fc4b89ce45f122b4b2ae43cc",
+    "coming_digest": "7a01e232b872279ca06b13849c8a575b693b28b64abbdf4003f2e49a8fce0af5",
     "last_health_slot": "2026-12-15 12"
 }
